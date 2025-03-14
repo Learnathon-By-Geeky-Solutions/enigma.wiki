@@ -37,5 +37,3 @@ For more details, see the [Summary & Next Steps](Summary-Next-Steps) page.
 To get started with the project, visit the [README](https://github.com/your-username/your-repo) file in the main repository for installation instructions, usage examples, and contribution guidelines.
 
 ---
-
-**Note**: Replace `your-username` and `your-repo` in the README link with your actual GitHub username and repository name.
